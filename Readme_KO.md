@@ -9,6 +9,8 @@ Version: **v2.5.9.2 Final** · Language: **한국어** ·
 
 이 프로젝트는 Microsoft Entra ID의 ID 관리, 인증 정책, 디바이스, 특권 접근, 애플리케이션 접근 제어와 Azure의 역할 기반 접근 제어(RBAC), Key Vault, 비용 관리를 하나의 대화형 PowerShell 메뉴에서 실습하도록 만든 데모 런처입니다. 각 메뉴는 콘솔 결과와 함께 Azure Portal 및 Microsoft Entra 관리 센터에서 확인할 항목을 안내합니다.
 
+<img width="1536" height="1024" alt="Entra-Azure-Practical-Training" src="https://github.com/user-attachments/assets/695f780d-8775-4301-a507-3c71bf8f7da7" />
+
 **주요 학습 목표**
 - Entra 테넌트, 사용자, 그룹, 라이선스와 Azure 구독의 관계 이해
 - 다단계 인증(MFA)과 조건부 액세스(Conditional Access) 평가
