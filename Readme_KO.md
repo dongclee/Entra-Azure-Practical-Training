@@ -1,7 +1,7 @@
 # Microsoft Entra ID + Azure Practical Demo Launcher
 
 **PowerShell 기반 Microsoft Entra ID 및 Azure 실습 교육 프로젝트**  
-Version: **v2.5.9.2 Final** · Language: **한국어** · [English README](README_EN.md)
+Version: **v2.5.9.2 Final** · Language: **한국어** · 
 
 > **교육 및 테스트 전용**: Microsoft Entra ID 테넌트와 Azure 구독의 실제 개체를 생성, 수정, 삭제합니다. 운영 테넌트가 아닌 별도 실습 환경에서 사용하세요.
 
