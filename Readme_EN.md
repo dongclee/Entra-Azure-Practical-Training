@@ -5,6 +5,8 @@ Version: **v2.5.9.2 Final** · Language: **English** ·
 
 > **Training and testing only.** This launcher creates, changes, and deletes real objects in a Microsoft Entra tenant and Azure subscription. Use an isolated lab, not a production tenant.
 
+<img width="1536" height="1024" alt="Entra-Azure-Practical-Training" src="https://github.com/user-attachments/assets/15fb7ce9-c196-4e3e-8da5-2fce92fca6a4" />
+
 ## Overview
 
 This project brings identity administration, authentication policies, device scenarios, privileged access, application assignment, Azure role-based access control (RBAC), Key Vault, and cost management into one interactive PowerShell launcher. Each menu provides console output and guidance for checking results in the Azure portal and Microsoft Entra admin center.
