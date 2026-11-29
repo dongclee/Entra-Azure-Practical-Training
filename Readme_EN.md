@@ -1,7 +1,7 @@
 # Microsoft Entra ID + Azure Practical Demo Launcher
 
 **A menu-driven PowerShell training lab for Microsoft Entra ID and Azure**  
-Version: **v2.5.9.2 Final** · Language: **English** · [한국어 README](README.md)
+Version: **v2.5.9.2 Final** · Language: **English** · 
 
 > **Training and testing only.** This launcher creates, changes, and deletes real objects in a Microsoft Entra tenant and Azure subscription. Use an isolated lab, not a production tenant.
 
